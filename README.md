@@ -19,3 +19,5 @@ Gratuit : GitHub Pages, Cloudflare Pages ou Netlify (glisser-déposer le dossier
 
 ## 4. Extraction par IA (optionnel)
 Sans clé, chaque mail non lu devient une tâche « Traiter : objet ». Avec une clé Anthropic ou OpenRouter, l'IA ne garde que les mails demandant une action, avec priorité et échéance. La clé reste dans le navigateur.
+
+
